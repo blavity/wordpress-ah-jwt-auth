@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: wordpress-ah-jwt-auth
+  description: "WordPress AH JWT Auth Plugin"
+  annotations:
+    github.com/project-slug: blavity/wordpress-ah-jwt-auth
+spec:
+  type: library
+  lifecycle: production
+  owner: engineering
